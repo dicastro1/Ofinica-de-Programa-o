@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio Castronomia</title>
+    <link rel="stylesheet" href="./styleindex.css">
+</head>
+
+<body>
+    
+<header>
+    <!--titulo pagina-->
+    <h1>Cardápio Castronomia</h1>
+    <a href="../Login/login.html">Login</a>
+</header>
+
+<main>
+
+    <!--Pratos-->
+    <section class="menu">
+        <h2>Pratos 🍽️</h2>
+
+        <div class="produtos">
+
+            <!--Hamburguer-->
+            <a href="#hamburguer" class="card">
+                <img src="../images/Produtos/Comida/hamburguer.png">
+                <div class="info">
+                    <h3>Hamburguer Artesanal</h3>
+                    <p>Pão brioche, carne 180g, bacon crocante, queijo e molho especial.</p>
+                    <span>R$ 20,00</span>
+                </div>
+            </a>
+
+
+            <!--pizza-->
+            <a href="#pizza" class="card">
+                <img src="../images/Produtos/Comida/mini pizza.png">
+                <div class="info">
+                    <h3>Mini Pizza</h3>
+                    <p>Massa leve com molho caseiro, calabresa, e queijo.</p>
+                    <span>R$ 12,00</span>
+                </div>
+            </a>
+
+            <!--frango-->
+            <a href="#frango" class="card">
+                <img src="../images/Produtos/Comida/frango.png">
+                <div class="info">
+                    <h3>Frango Empanado</h3>
+                    <p>Frango empanado crocante com molho Cane's</p>
+                    <span>R$ 18,00</span>
+                </div>
+            </a>
+
+            <!--batata-->
+            <a href="#batata" class="card">
+                <img src="../images/Produtos/Comida/batata frita.png">
+                <div class="info">
+                    <h3>Batata Frita</h3>
+                    <p>Batatas frita com cheddar e bacon.</p>
+                    <span>R$ 12,00</span>
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+
+    <!--Bebidas-->
+    <section class="menu">
+        <h2>Bebidas🥤</h2>
+
+        <div class="produtos">
+
+            <!--Refrigerante-->
+            <a href="#refri" class="card">
+                <img src="../images/Produtos/Bebida/refrigeraante.png">
+                <div class="info">
+                    <h3>Refrigerante</h3>
+                    <p>Lata 350ml</p>
+                    <span>R$ 4,50</span>
+                </div>
+            </a>
+
+            <!--suco-->
+            <a href="#suco" class="card">
+                <img src="../images/Produtos/Bebida/sucos.png">
+                <div class="info">
+                    <h3>Suco Natural</h3>
+                    <p>Suco natural 500ml</p>
+                    <span>R$ 8,00</span>
+                </div>
+            </a>
+
+            <!--cafe-->
+            <a href="#cafe" class="card">
+                <img src="../images/Produtos/Bebida/cafe.png">
+                <div class="info">
+                    <h3>Café Expresso</h3>
+                    <p>Xícara de café expresso</p>
+                    <span>R$ 4,00</span>
+                </div>
+            </a>
+        
+        </div>
+    </section>
+</main>
+
+<!--clique no card-->
+
+<!--hamburguer-->
+<div id="hamburguer" class="modal">
+    <a href="#" class="fechar">&times;</a>
+    <div class="modal-content">
+        <img src="../images/Produtos/Comida/hamburguer.png">
+        <div class="modal-info">
+            <h2>Hamburguer Artesanal</h2>
+            <p>Pão brioche, carne 180g, bacon crocante, queijo e molho especial.</p>
+            <span>R$ 20,00</span>
+            <a href="#comprar" class="btn">Comprar</a>
+        </div>
+    </div>
+</div>
+
+<!--pizza-->
+<div id="pizza" class="modal">
+    <a href="#" class="fechar">&times;</a>
+    <div class="modal-content">
+        <img src="../images/Produtos/Comida/mini pizza.png">
+        <div class="modal-info">
+            <h2>Mini Pizza</h2>
+            <p>Massa leve com molho caseiro, calabresa, e queijo.</p>
+            <span>R$ 12,00</span>
+            <a href="#comprar" class="btn">Comprar</a>
+        </div>
+    </div>
+</div>
+
+<!--frango-->
+<div id="frango" class="modal">
+    <a href="#" class="fechar">&times;</a>
+    <div class="modal-content">
+        <img src="../images/Produtos/Comida/frango.png">
+        <div class="modal-info">
+            <h2>Frango Empanado </h2>
+            <p>Frango empanado crocante com molho Cane's.</p>
+            <span>R$ 18,00</span>
+            <a href="#comprar" class="btn">Comprar</a>
+        </div>
+    </div>
+</div>
+
+<!--batata-->
+<div id="batata" class="modal">
+    <a href="#" class="fechar">&times;</a>
+    <div class="modal-content">
+        <img src="../images/Produtos/Comida/batata frita.png">
+        <div class="modal-info">
+            <h2>Batata Frita  </h2>
+            <p>Batata frita com cheddar e bacon</p>
+            <span>R$ 18,00</span>
+            <a href="#comprar" class="btn">Comprar</a>
+        </div>
+    </div>
+</div>
+
+<!--refrigerante-->
+<div id="refri" class="modal">
+    <a href="#" class="fechar">&times;</a>
+    <div class="modal-content">
+        <img src="../images/Produtos/Bebida/refrigeraante.png">
+        <div class="modal-info">
+            <h2>Refrigerante </h2>
+            <p>Refrigerante lata 350ml.</p>
+            <span>R$ 4,50</span>
+            <a href="#comprar" class="btn">Comprar</a>
+        </div>
+    </div>
+</div>
+
+<!--suco-->
+<div id="suco" class="modal">
+    <a href="#" class="fechar">&times;</a>
+    <div class="modal-content">
+        <img src="../images/Produtos/Bebida/sucos.png">
+        <div class="modal-info">
+            <h2>Suco Natural </h2>
+            <p>Suco natural 500ml.</p>
+            <span>R$ 8,00</span>
+            <a href="#comprar" class="btn">Comprar</a>
+        </div>
+    </div>
+</div>
+
+<!--cafe-->
+<div id="cafe" class="modal">
+    <a href="#" class="fechar">&times;</a>
+    <div class="modal-content">
+        <img src="../images/Produtos/Bebida/cafe.png">
+        <div class="modal-info">
+            <h2>Café Expresso </h2>
+            <p>Xícara de café expresso</p>
+            <span>R$ 4,00</span>
+            <a href="#comprar" class="btn">Comprar</a>
+        </div>
+    </div>
+</div>
+
+<!--Entre em contato-->
+<div id="comprar" class="modal">
+    <a href="#" class="fechar">&times;</a>
+    <div class="modal-content center">
+        <div class="modal-info">
+            <h2>Finalize seu pedido</h2>
+            <p>Entre em contato pelo WhatsApp</p>
+            <span>(62) 99999-9999</span>
+            <a href="#" class="btn">Fechar</a>
+        </div>
+    </div>
+</div>
+
+<!--rodape, direitos reservados kkk-->
+<footer>
+    <p>© 2026 - Todos Direitos Reservados Castronomia</p>
+</footer>
+
+</body>
+</html>

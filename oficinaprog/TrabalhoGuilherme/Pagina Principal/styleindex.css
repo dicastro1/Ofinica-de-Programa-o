@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #ffe5d0;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #353839;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+header h1 {
+    font-size: 40px;
+    color: white;
+}
+
+header a {
+    position: absolute;
+    right: 40px;
+    color: #BDC3C7;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Main */
+main {
+    padding: 30px;
+    background-color: #f7e7ce;
+}
+
+.menu h2 {
+    margin: 30px 0;
+    font-size: 30px;
+    border-left: 5px solid #ff6a00;
+    padding-left: 10px;
+}
+
+/* Grid */
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+/* Card */
+.card {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    text-decoration: none;
+    color: #333;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 45vh;
+}
+
+.info {
+    padding: 15px;
+}
+
+/* Modal */
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.modal:target {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.modal-content {
+    background: #fff;
+    padding: 40px;
+    border-radius: 15px;
+    display: flex;
+    gap: 40px;
+    max-width: 1000px;
+    width: 90%;
+}
+
+.center {
+    justify-content: center;
+}
+
+.modal-content img {
+    width: 400px;
+    border-radius: 10px;
+}
+
+.modal-info {
+    max-width: 450px;
+}
+
+.modal-info h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.modal-info p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.modal-info span {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: #ff6a00;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.btn:hover {
+    background: #e55d00;
+}
+
+.fechar{
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    font-size: 35px;
+    text-decoration: none;
+}
+
+/*rodape*/
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #353839;
+    color: white;
+}
